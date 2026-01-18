@@ -1,0 +1,27 @@
+npm install
+npm i jsonwebtoken argon2 cookie-parser
+npm i pg dotenv
+npm i -D zod
+
+npm i express cors morgan pg dotenv uuid multer xmlbuilder2
+npm i -D nodemon
+
+npm i xmlbuilder2 multer
+
+npm i multer
+npm i archiver uuid
+npm i xmlbuilder2
+
+npm i socket.io
+
+npm i openai zod pg
+
+npm i express archiver change-case
+npm i archiver change-case
+
+##solucion al error de install archiver
+npm rm zod
+npm i openai@5.21.0 archiver change-case
+
+npm i nanoid
+npm i cors

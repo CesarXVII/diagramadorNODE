@@ -1,0 +1,27 @@
+NODE_ENV=development
+PORT=3000
+
+# Postgres
+PGHOST=localhost
+PGPORT=5432
+PGUSER=postgres
+PGPASSWORD=12345678
+PGDATABASE=planos_sw
+PGSSLMODE=disable
+PGSSL=false
+
+# JWT
+JWT_SECRET=jwt_password_super_seguro_123456
+JWT_EXPIRES=15m
+REFRESH_SECRET=jwt_refresh_password_super_seguro_654321
+REFRESH_EXPIRES=7d
+
+SHARE_JWT_SECRET=share_link_super_secret_123456
+SHARE_DEFAULT_TTL_HOURS=168
+FRONTEND_ORIGIN=http://localhost:5173
+
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4o-mini
+OPENAI_VISION_MODEL=gpt-4o
+
+
